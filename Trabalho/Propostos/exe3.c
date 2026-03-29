@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include <windows.h>
+
+int main() {
+    
+    char resposta;
+    float n1, n2, r; 
+    do {
+        system("cls");
+        printf("Calculadora de divisao de 2 numeros 2000: \n");
+        printf("Qual o primeiro numero?: \n");
+            scanf("%f", &n1);
+        printf("Qual o segundo numero?: \n");
+            scanf("%f", &n2);
+
+
+        r = n1 / n2;
+        printf("O resultado da divisao e: %.2f \n", r);
+
+
+        /*Reinicializador 2000*/
+        Sleep(5000);
+        system("cls");
+        printf("\n Deseja calcular novamente? (y/n): ");
+        scanf(" %c", &resposta);
+    } while (resposta == 'y' || resposta == 'Y');
+    return 0;
+}
